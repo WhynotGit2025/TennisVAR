@@ -2,7 +2,9 @@
 
 <h3 align="center">Stroke-Evidence-Grounded Tactical Reasoning for Tennis Videos</h3>
 
+<p align="center">
 From Shanghai Innovation Institute, Xiamen University, and Shanghai Jiao Tong University
+</p>
 
 <p align="center">
   <a href="https://scholar.google.com/citations?user=QJSp3NUAAAAJ">Yifan Mei</a><sup>1</sup>,
