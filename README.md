@@ -1,10 +1,4 @@
-<h1 align="center">🎾 TennisVAR</h1>
-
-<h3 align="center">Stroke-Evidence-Grounded Tactical Reasoning for Tennis Videos</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AAAI_2027-Accepted-8b1e3f?style=for-the-badge" alt="Accepted to AAAI 2027">
-</p>
+<h1 align="center">[AAAI 2027] TennisVAR: A Stroke-Evidence-Grounded Multimodal Large Language Model for Tactical Reasoning in Tennis Videos</h1>
 
 <p align="center">
   <a href="https://scholar.google.com/citations?user=QJSp3NUAAAAJ">Yifan Mei</a>,
