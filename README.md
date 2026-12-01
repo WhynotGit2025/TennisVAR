@@ -3,24 +3,16 @@
 <h3 align="center">Stroke-Evidence-Grounded Tactical Reasoning for Tennis Videos</h3>
 
 <p align="center">
-From Shanghai Innovation Institute, Xiamen University, and Shanghai Jiao Tong University
+  <img src="https://img.shields.io/badge/AAAI_2027-Accepted-8b1e3f?style=for-the-badge" alt="Accepted to AAAI 2027">
 </p>
 
 <p align="center">
-  <a href="https://scholar.google.com/citations?user=QJSp3NUAAAAJ">Yifan Mei</a><sup>1</sup>,
-  Qingling Shi<sup>1</sup>,
-  <a href="https://scholar.google.com/citations?user=K13qHZoAAAAJ">Changli Wu</a><sup>1,2,†</sup>,
-  <a href="https://scholar.google.com/citations?user=oW6qV1oAAAAJ">Jiayuan Rao</a><sup>3</sup>,
-  <a href="https://scholar.google.com/citations?user=xp_rICcAAAAJ">Jiayi Ji</a><sup>1</sup>,
-  <a href="https://scholar.google.com/citations?user=iYEcVaAAAAAJ">Liujuan Cao</a><sup>1,*</sup>
-</p>
-
-<p align="center">
-  <sup>1</sup> Xiamen University &nbsp; · &nbsp;
-  <sup>2</sup> Shanghai Innovation Institute &nbsp; · &nbsp;
-  <sup>3</sup> Shanghai Jiao Tong University
-  <br>
-  <sup>†</sup> Project leader &nbsp; · &nbsp; <sup>*</sup> Corresponding author
+  <a href="https://scholar.google.com/citations?user=QJSp3NUAAAAJ">Yifan Mei</a>,
+  Qingling Shi,
+  <a href="https://scholar.google.com/citations?user=K13qHZoAAAAJ">Changli Wu</a>,
+  <a href="https://scholar.google.com/citations?user=oW6qV1oAAAAJ">Jiayuan Rao</a>,
+  <a href="https://scholar.google.com/citations?user=xp_rICcAAAAJ">Jiayi Ji</a>,
+  <a href="https://scholar.google.com/citations?user=iYEcVaAAAAAJ">Liujuan Cao</a>
 </p>
 
 <p align="center">
@@ -43,6 +35,7 @@ Given a rally and a tactical question, TennisVAR traces the relevant stroke sequ
 
 ## 📰 News
 
+- **[2026.12]** 🏆 TennisVAR has been accepted to **AAAI 2027**!
 - **[2026.08]** 🎉 Core model code and training interfaces are released.
 - **[2026.08]** 📄 The TennisVAR preprint is available on [arXiv](https://arxiv.org/abs/2608.12920).
 - **Coming next:** TRACE access instructions and pretrained checkpoints.
