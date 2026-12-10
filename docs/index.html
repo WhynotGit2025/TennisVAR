@@ -7,6 +7,8 @@
   <title>TennisVAR | AAAI 2027</title>
   <link rel="icon" href="public/favicon.svg">
   <link rel="stylesheet" href="styles.css">
+  <script src="public/echarts-5.6.0.min.js" defer></script>
+  <script src="public/tennisvar-radar.js" defer></script>
 <!-- Lucide icons. ISC License
 
 Copyright (c) 2026 Lucide Icons and Contributors
@@ -136,6 +138,24 @@ SOFTWARE.
     <section class="section page divided" id="results">
       <h2>Results</h2>
       <p class="section-intro">Evidence localization, tactical understanding, and answer generation on TRACE</p>
+      <div id="tennisvar-radar-preview" class="benchmark-radar">
+        <div class="radar-controls">
+          <div class="radar-modes" role="group" aria-label="Radar scale">
+            <button type="button" data-mode="detail" aria-pressed="true">Expanded scale</button>
+            <button type="button" data-mode="raw" aria-pressed="false">Linear 0–100</button>
+          </div>
+          <label class="radar-group-label" for="radar-group">Compare
+            <select id="radar-group">
+              <option value="all">All models · 15</option>
+              <option value="sft">SFT comparison · 4</option>
+              <option value="closed">Closed-source comparison · 6</option>
+              <option value="open">Open-source comparison · 7</option>
+            </select>
+          </label>
+        </div>
+        <p id="radar-scale-description" class="radar-scale-description" aria-live="polite">Expanded center · Nonlinear axes · Original scores</p>
+        <div id="tennisvar-radar-chart" role="img" aria-label="Fifteen-model comparison on ten TRACE metrics. Expanded scale uses labeled, axis-specific nonlinear scales starting at zero. Exact scores are in the table below."></div>
+      </div>
       <div class="table-scroll" tabindex="0" role="region" aria-label="Main benchmark results">
         <table class="main-results">
           <caption>TRACE test set · All metrics ↑ (0–100)</caption>

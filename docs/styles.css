@@ -73,6 +73,35 @@ td span { color: #62676c; font-size: 14px; font-weight: 400; }
 .main-results .ours th { font-weight: 700; }
 .main-results abbr { text-decoration: none; cursor: help; }
 .main-results u { text-underline-offset: 3px; }
+.benchmark-radar {
+  --foreground: var(--ink);
+  --muted-foreground: #62666a;
+  --border: #e4e8e6;
+  --background: #fff;
+  --popover: #fff;
+  --popover-foreground: #323232;
+  --viz-series-1: var(--accent);
+  --viz-series-2: #537ca8;
+  --viz-series-3: #c58e42;
+  --viz-series-4: #b16c88;
+  --viz-series-5: #8975b0;
+  --viz-series-6: #459b9c;
+  margin: 34px 0 40px;
+  font-size: 14px;
+}
+.radar-controls { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 16px 28px; }
+.radar-modes { display: inline-flex; gap: 3px; padding: 4px; background: #f3f4f3; border-radius: 28px; }
+.radar-modes button { min-height: 40px; padding: 8px 19px; border: 0; border-radius: 24px; background: transparent; color: #5d625f; font: inherit; cursor: pointer; transition: background-color .18s, color .18s; }
+.radar-modes button[aria-pressed="true"] { background: #363636; color: #fff; }
+.radar-modes button:hover { background: #e8eae8; color: #242424; }
+.radar-modes button[aria-pressed="true"]:hover { background: #222; color: #fff; }
+.radar-modes button:focus-visible { outline: 2px solid var(--link-color); outline-offset: 2px; }
+.radar-group-label { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 12px; max-width: 100%; color: var(--muted); }
+.radar-group-label select { min-height: 44px; width: 285px; max-width: 100%; padding: 8px 18px; border: 1px solid #d7ddd9; border-radius: 24px; color: var(--ink); background: #fff; font: inherit; cursor: pointer; transition: border-color .18s; }
+.radar-group-label select:hover { border-color: #9ba8a0; }
+.radar-group-label select:focus-visible { outline: 2px solid var(--link-color); outline-offset: 2px; }
+.radar-scale-description { margin: 14px 0 6px; text-align: center; color: var(--muted); font: 14px/1.5 Georgia, "Times New Roman", serif; }
+#tennisvar-radar-chart { width: 100%; height: 850px; }
 .citation { padding-bottom: 70px; }
 .citation pre { margin: 24px 0 0; padding: 22px; border-radius: 5px; background: #f5f5f5; overflow-x: auto; font: 13px/1.65 "SFMono-Regular", Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
 footer { padding: 25px 0 40px; border-top: 1px solid #e8e8e8; text-align: center; font-size: 12px; color: #999; }
@@ -89,6 +118,10 @@ footer { padding: 25px 0 40px; border-top: 1px solid #e8e8e8; text-align: center
   h3 { font-size: 21px; margin-top: 30px; }
   .band { padding-block: 34px; }
   .teaser { padding-bottom: 28px; }
+  .radar-controls { flex-direction: column; gap: 12px; }
+  .radar-group-label { flex-direction: column; gap: 6px; }
+  .radar-group-label select { width: 280px; font-size: 16px; }
+  .benchmark-radar { margin-top: 26px; }
   figcaption { font-size: 16px; text-align: left; }
   .abstract p { text-align: left; }
   .dataset-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 22px; }
@@ -103,4 +136,5 @@ footer { padding: 25px 0 40px; border-top: 1px solid #e8e8e8; text-align: center
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .radar-modes button, .radar-group-label select { transition: none; }
 }
