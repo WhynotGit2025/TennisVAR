@@ -3,79 +3,209 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="TennisVAR: evidence-grounded tactical reasoning in tennis videos.">
-  <title>[AAAI 2027] TennisVAR</title>
+  <meta name="description" content="TennisVAR, AAAI 2027: stroke-evidence-grounded tactical reasoning in tennis videos. Explore the TRACE benchmark, method, and results.">
+  <title>TennisVAR | AAAI 2027</title>
   <link rel="icon" href="public/favicon.svg">
   <link rel="stylesheet" href="styles.css">
+<!-- Lucide icons. ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+- --
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+ -->
 </head>
 <body>
+  <a class="skip-link" href="#abstract">Skip to content</a>
   <main>
     <header class="hero page">
-      <h1><span class="venue-prefix">[AAAI 2027]</span> TennisVAR</h1>
-      <p class="subtitle">A Stroke-Evidence-Grounded Multimodal Large Language Model for Tactical Reasoning in Tennis Videos</p>
+      <h1><span class="title-line">TennisVAR: A Stroke-Evidence-Grounded Multimodal Large Language Model</span><span class="title-line">for Tactical Reasoning in Tennis Videos</span></h1>
       <p class="authors">
-        <a href="https://scholar.google.com/citations?user=QJSp3NUAAAAJ">Yifan Mei</a>,
-        <a href="#">Qingling Shi</a>,
-        <a href="https://scholar.google.com/citations?user=K13qHZoAAAAJ">Changli Wu</a>,
-        <a href="https://scholar.google.com/citations?user=oW6qV1oAAAAJ">Jiayuan Rao</a>,
-        <a href="https://scholar.google.com/citations?user=xp_rICcAAAAJ">Jiayi Ji</a>,
-        <a href="https://scholar.google.com/citations?user=iYEcVaAAAAAJ">Liujuan Cao</a>
+        <span><a href="https://scholar.google.com/citations?user=QJSp3NUAAAAJ">Yifan Mei</a><sup>1</sup>,</span>
+        <span>Qingling Shi<sup>1</sup>,</span>
+        <span><a href="https://scholar.google.com/citations?user=K13qHZoAAAAJ">Changli Wu</a><sup>1,2</sup>,</span>
+        <span><a href="https://scholar.google.com/citations?user=oW6qV1oAAAAJ">Jiayuan Rao</a><sup>3</sup>,</span>
+        <span><a href="https://scholar.google.com/citations?user=xp_rICcAAAAJ">Jiayi Ji</a><sup>1</sup>,</span>
+        <span><a href="https://scholar.google.com/citations?user=iYEcVaAAAAAJ">Liujuan Cao</a><sup>1</sup></span>
       </p>
-      <div class="links">
-        <a href="https://arxiv.org/pdf/2608.12920" target="_blank" rel="noreferrer">Paper ↗</a>
-        <a href="#method">Method</a>
-        <a href="https://github.com/WhynotGit2025/TennisVAR" target="_blank" rel="noreferrer">Code ↗</a>
-        <a href="#bibtex">BibTeX</a>
-      </div>
+      <p class="affiliations">
+        <span><sup>1</sup> Xiamen University</span>
+        <span><sup>2</sup> Shanghai Innovation Institute</span>
+        <span><sup>3</sup> Shanghai Jiao Tong University</span>
+      </p>
+      <p class="venue">AAAI 2027</p>
+      <nav class="resource-links" aria-label="Project resources">
+        <a href="https://arxiv.org/pdf/2608.12920" target="_blank" rel="noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Paper</a>
+        <a href="https://github.com/WhynotGit2025/TennisVAR" target="_blank" rel="noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>Code</a>
+        <a href="https://huggingface.co/datasets/WhynotHug/TRACE" target="_blank" rel="noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg>Dataset</a>
+        <a href="https://arxiv.org/abs/2608.12920" target="_blank" rel="noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>arXiv</a>
+      </nav>
     </header>
 
-    <section class="abstract page">
-      <h2>Abstract</h2>
-      <p>Sports-video understanding is moving beyond event recognition toward explaining how actions collectively shape match progression. TennisVAR bridges this perception-to-understanding gap by modeling ordered stroke events, their tactical relations, and the evidence supporting each conclusion. The model produces grounded answers, hierarchical tactic labels, supporting strokes, and decisive key actions, making rally-level reasoning explicit and verifiable.</p>
-    </section>
-
-    <section class="content page">
-      <h2>Project Demo</h2>
-      <figure class="demo-figure">
-        <video autoplay muted loop playsinline aria-label="TennisVAR project demo">
-          <source src="public/tennisvar-demo.mp4" type="video/mp4">
-        </video>
+    <section class="teaser page" aria-label="TennisVAR demonstration">
+      <figure>
+        <img src="public/tennisvar-demo.gif" alt="TennisVAR demonstration of evidence-grounded tactical reasoning">
+        <figcaption><strong>From strokes to tactics.</strong> TennisVAR connects a rally's stroke events to supporting evidence, decisive actions, and an answer grounded in what happened on court.</figcaption>
       </figure>
     </section>
 
-    <section class="content page">
+    <section class="band abstract" id="abstract">
+      <div class="page prose">
+        <h2>Abstract</h2>
+        <p>Sports-video understanding is moving beyond event recognition toward explaining how actions collectively shape match progression. We introduce <strong>stroke-evidence-grounded tactical reasoning</strong>: answering a rally-level question while identifying a hierarchical tactic, an ordered sequence of supporting strokes, and decisive key actions, each anchored to its racket-ball contact frame.</p>
+        <p>Our <strong>TRACE</strong> benchmark brings these annotations together across factual perception, tactical understanding, and decision reasoning. Building on TRACE, <strong>TennisVAR</strong> follows an <em>event–relation–evidence–tactic</em> pipeline: an Event Parsing Module turns rallies into explicit stroke events, and a Tactical Graph-Guided Temporal Reasoner models rally progression and same-player decisions to select evidence for grounded answer generation.</p>
+      </div>
+    </section>
+
+    <section class="section page" id="dataset">
       <h2>TRACE Benchmark</h2>
-      <p class="description">TRACE organizes rally-level perception, tactical understanding, and decision reasoning around ordered evidence chains.</p>
+      <p class="section-intro">Tactical Reasoning with Action-Chain Evidence in Tennis</p>
+      <dl class="dataset-stats">
+        <div><dt>Rally videos</dt><dd>11,189</dd></div>
+        <div><dt>Stroke events</dt><dd>41,485</dd></div>
+        <div><dt>Tactical units</dt><dd>25,429</dd></div>
+        <div><dt>Question-answer pairs</dt><dd>11,189</dd></div>
+      </dl>
       <figure>
-        <img src="public/trace-figure.png" alt="TRACE benchmark overview">
+        <a class="figure-link" href="public/trace-figure.png" target="_blank" rel="noreferrer" aria-label="Open full-size TRACE benchmark overview">
+          <img src="public/trace-figure.png" width="2419" height="940" loading="lazy" alt="Updated TRACE data construction pipeline: rally preparation, evidence-grounded tactical annotation, expert review, and question-answer verification.">
+        </a>
+        <figcaption><strong>From rally facts to verified evidence.</strong> TRACE combines fine-grained stroke annotations, expert-verified tactical units, and question-conditioned evidence chains in one benchmark.</figcaption>
+      </figure>
+
+      <h3>Questions and Evidence</h3>
+      <figure class="distribution-figure">
+        <a class="figure-link" href="public/trace-qa-distribution.png" target="_blank" rel="noreferrer" aria-label="Open full-size question and evidence distributions">
+          <img src="public/trace-qa-distribution.png" width="2291" height="572" loading="lazy" alt="TRACE includes 3,643 factual perception questions, 6,376 tactical understanding questions, and 1,170 decision reasoning questions, with evidence complexity and coverage by level.">
+        </a>
+        <figcaption><strong>Three reasoning levels.</strong> Q1 focuses on observable facts; Q2 connects strokes into tactical patterns; Q3 examines choices and their observable consequences. Q3 rallies average 7.16 strokes, while their supporting evidence averages 3.20 strokes.</figcaption>
       </figure>
     </section>
 
-    <section class="content page" id="method">
-      <h2>TennisVAR</h2>
-      <p class="description">TennisVAR follows an event - relation - evidence - tactic reasoning paradigm for traceable tactical answers.</p>
+    <section class="section page divided" id="method">
+      <h2>Method</h2>
+      <p class="section-intro">TennisVAR follows an event - relation - evidence - tactic reasoning paradigm for traceable tactical answers.</p>
       <figure>
-        <img src="public/tennisvar-figure.png" alt="TennisVAR model overview">
+        <a class="figure-link" href="public/tennisvar-figure.png" target="_blank" rel="noreferrer" aria-label="Open full-size TennisVAR architecture">
+          <img src="public/tennisvar-figure.png" width="5744" height="2466" loading="lazy" alt="TennisVAR architecture with event parsing, tactical graph reasoning, evidence routing, and grounded answer generation.">
+        </a>
+        <figcaption>
+          <p><strong>From video to stroke events.</strong> The Event Parsing Module combines visual semantics, motion statistics, and ball trajectories to locate racket-ball contacts and predict stroke attributes. These events form a stroke graph, with temporal edges tracking rally progression and same-player edges linking successive decisions.</p>
+          <p><strong>From evidence to tactical answers.</strong> The Tactical Graph-Guided Temporal Reasoner uses the question and stroke graph to select supporting strokes and decisive key actions. An evidence router brings these cues together with global and local video frames for the multimodal generator, which produces a tactical answer and an explanation tied to the selected action chain.</p>
+        </figcaption>
       </figure>
     </section>
 
-    <section class="content page">
+    <section class="section page divided" id="results">
+      <h2>Results</h2>
+      <p class="section-intro">Evidence localization, tactical understanding, and answer generation on TRACE</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Main benchmark results">
+        <table class="main-results">
+          <caption>TRACE test set · All metrics ↑ (0–100)</caption>
+          <thead>
+            <tr><th scope="col" rowspan="2">Model</th><th scope="colgroup" colspan="5">Evidence</th><th scope="colgroup" colspan="2">Tactical</th><th scope="colgroup" colspan="3">Text</th><th scope="col" rowspan="2">Total</th></tr>
+            <tr><th scope="col"><abbr title="Temporal F1 at 8-frame tolerance">T-F1@8</abbr></th><th scope="col"><abbr title="Temporal F1 at 16-frame tolerance">T-F1@16</abbr></th><th scope="col"><abbr title="Temporal intersection over union at 4-frame tolerance">T-IoU@4</abbr></th><th scope="col"><abbr title="Frame accuracy at 8-frame tolerance">F-Acc@8</abbr></th><th scope="col"><abbr title="Frame accuracy at 16-frame tolerance">F-Acc@16</abbr></th><th scope="col"><abbr title="Hierarchical tactic F1">Hier. F1</abbr></th><th scope="col"><abbr title="Key-action accuracy">Key Acc.</abbr></th><th scope="col">ROUGE-L</th><th scope="col">CIDEr</th><th scope="col">BLEU-4</th></tr>
+          </thead>
+          <tbody aria-label="Open-source zero-shot">
+            <tr class="setting-row"><th colspan="12" scope="rowgroup">Open-source · Zero-shot</th></tr>
+            <tr><th scope="row">Llama-4-Scout</th><td>0.09</td><td>0.09</td><td>0.00</td><td>0.00</td><td>0.00</td><td>5.52</td><td>0.00</td><td>19.81</td><td>1.88</td><td>7.08</td><td>2.76</td></tr>
+            <tr><th scope="row">Llama-4-Maverick</th><td>0.92</td><td>1.28</td><td>0.89</td><td>0.00</td><td>0.00</td><td>6.24</td><td>2.47</td><td>19.41</td><td>2.25</td><td>7.82</td><td>3.58</td></tr>
+            <tr><th scope="row">DeepSeek-VL2</th><td>2.97</td><td>4.23</td><td>1.60</td><td>0.00</td><td>0.53</td><td>1.51</td><td>3.50</td><td>7.38</td><td>0.51</td><td>3.19</td><td>2.42</td></tr>
+            <tr><th scope="row">Qwen2.5-VL-3B</th><td>5.92</td><td>10.69</td><td>3.95</td><td>0.44</td><td>0.84</td><td>2.93</td><td>10.07</td><td>0.63</td><td>0.03</td><td>0.20</td><td>4.19</td></tr>
+            <tr><th scope="row">Qwen2.5-VL-7B</th><td>10.62</td><td>16.55</td><td>9.88</td><td>1.96</td><td>3.89</td><td>7.73</td><td>20.91</td><td>10.45</td><td>0.74</td><td>3.64</td><td>9.57</td></tr>
+            <tr><th scope="row">Qwen3-VL-8B</th><td>17.94</td><td>21.47</td><td>10.87</td><td>1.50</td><td>3.99</td><td>8.15</td><td>22.96</td><td>19.75</td><td>2.20</td><td>6.78</td><td>12.16</td></tr>
+          </tbody>
+          <tbody aria-label="Closed-source zero-shot">
+            <tr class="setting-row"><th colspan="12" scope="rowgroup">Closed-source · Zero-shot</th></tr>
+            <tr><th scope="row">Gemini-3-Pro</th><td>30.15</td><td>47.53</td><td>12.65</td><td>2.13</td><td>6.42</td><td>11.50</td><td>24.11</td><td>26.83</td><td>3.13</td><td>9.98</td><td>17.89</td></tr>
+            <tr><th scope="row">Gemini-3.1-Pro</th><td>30.59</td><td>48.36</td><td>12.41</td><td>3.54</td><td>8.55</td><td>13.33</td><td>26.02</td><td>26.66</td><td>3.05</td><td>9.63</td><td>18.87</td></tr>
+            <tr><th scope="row">Claude-Sonnet-4.6</th><td>27.95</td><td>38.20</td><td>19.50</td><td>0.00</td><td>0.00</td><td>12.51</td><td>16.28</td><td>22.15</td><td>0.28</td><td>5.80</td><td>14.77</td></tr>
+            <tr><th scope="row">Claude-Opus-4.6</th><td>27.09</td><td>36.21</td><td>18.23</td><td>0.00</td><td>0.00</td><td>14.59</td><td>16.59</td><td>22.47</td><td>0.39</td><td>5.92</td><td>14.75</td></tr>
+            <tr><th scope="row">GPT-5.5</th><td>37.03</td><td>49.49</td><td><u>24.54</u></td><td>1.31</td><td>2.57</td><td>12.67</td><td>16.50</td><td>26.33</td><td>2.16</td><td>9.00</td><td>18.36</td></tr>
+          </tbody>
+          <tbody aria-label="Supervised fine-tuning">
+            <tr class="setting-row"><th colspan="12" scope="rowgroup">Supervised Fine-Tuning</th></tr>
+            <tr><th scope="row">InternVL3-8B</th><td><u>53.10</u></td><td><u>68.84</u></td><td>23.16</td><td><u>27.42</u></td><td><u>43.89</u></td><td>59.91</td><td>44.75</td><td>55.28</td><td>23.82</td><td>32.99</td><td>44.81</td></tr>
+            <tr><th scope="row">Qwen2.5-VL-7B</th><td>45.93</td><td>66.60</td><td>19.61</td><td>21.41</td><td>35.58</td><td><u>64.90</u></td><td>45.76</td><td>54.05</td><td>22.31</td><td>31.60</td><td>42.71</td></tr>
+            <tr><th scope="row">Qwen3-VL-8B</th><td>49.46</td><td>67.96</td><td>21.06</td><td>25.52</td><td>39.56</td><td>64.49</td><td><u>47.13</u></td><td><u>56.20</u></td><td><u>25.32</u></td><td><u>34.45</u></td><td><u>44.83</u></td></tr>
+          </tbody>
+          <tbody>
+            <tr class="ours"><th scope="row">TennisVAR (Ours)</th><td>73.04</td><td>76.59</td><td>56.19</td><td>47.86</td><td>51.66</td><td>70.98</td><td>52.27</td><td>57.98</td><td>27.12</td><td>36.28</td><td>57.11</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Expert Evaluation</h3>
+      <p class="section-intro">Expert evaluation of answer quality and evidence grounding</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Expert evaluation results">
+        <table>
+          <caption>300 test questions · Three tennis experts · Five-point ratings (mean ± SD)</caption>
+          <thead><tr><th scope="col">Model</th><th scope="col">Correctness ↑</th><th scope="col">Completeness ↑</th><th scope="col">Evidence<br>sufficiency ↑</th><th scope="col">Rationale<br>faithfulness ↑</th><th scope="col">Hallucination<br>rate ↓</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Qwen3-VL-8B-SFT</th><td>3.63 <span>± 0.86</span></td><td>3.38 <span>± 0.91</span></td><td>3.16 <span>± 0.97</span></td><td>3.24 <span>± 0.93</span></td><td>18.0%</td></tr>
+            <tr class="ours"><th scope="row">TennisVAR</th><td>4.14 <span>± 0.70</span></td><td>3.95 <span>± 0.78</span></td><td>4.08 <span>± 0.73</span></td><td>4.02 <span>± 0.75</span></td><td>8.3%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section page" id="qualitative-results">
       <h2>Qualitative Results</h2>
-      <p class="description">TennisVAR links temporally distributed strokes to its tactical answer and rationale.</p>
+      <p class="section-intro">TennisVAR links temporally distributed strokes to its tactical answer and rationale.</p>
       <figure>
-        <img src="public/result-figure.png" alt="TennisVAR qualitative results">
+        <a class="figure-link" href="public/result-figure.png" target="_blank" rel="noreferrer" aria-label="Open full-size qualitative examples">
+          <img src="public/result-figure.png" loading="lazy" alt="TennisVAR qualitative examples from Wimbledon and the US Open, with supporting strokes, key actions, answers, and explanations.">
+        </a>
       </figure>
     </section>
 
-    <section class="bibtex page" id="bibtex">
-      <h2>BibTeX</h2>
-      <pre>@article{mei2026tennisvar,
-  title  = {TennisVAR: A Stroke-Evidence-Grounded Multimodal Large Language Model for Tactical Reasoning in Tennis Videos},
-  author = {Mei, Yifan and Shi, Qingling and Wu, Changli and Rao, Jiayuan and Ji, Jiayi and Cao, Liujuan},
-  year   = {2026}
-}</pre>
+    <section class="band citation" id="bibtex">
+      <div class="page prose">
+        <h2>BibTeX</h2>
+        <pre><code>@article{mei2026tennisvar,
+  title   = {TennisVAR: A Stroke-Evidence-Grounded Multimodal Large Language Model for Tactical Reasoning in Tennis Videos},
+  author  = {Mei, Yifan and Shi, Qingling and Wu, Changli and Rao, Jiayuan and Ji, Jiayi and Cao, Liujuan},
+  journal = {arXiv preprint arXiv:2608.12920},
+  year    = {2026}
+}</code></pre>
+      </div>
     </section>
-
     <footer class="page">TennisVAR · Project page</footer>
   </main>
 </body>
